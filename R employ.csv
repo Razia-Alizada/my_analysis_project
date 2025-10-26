@@ -1,0 +1,22 @@
+Tax,Satisfaction,Gender,Age,Marital Status,Monthly Income,Coler Intersting,Do customers use perfume,Height
+18,S,F,20,Single,100$,Black,Yes,164
+15,S,M,30,Married,100$,Black,No,170
+10,S,M,25,Single,200$,White,Yes,167
+20,Vs,F,22,Single,300$,Red,Yes,180
+14,Ns,F,19,Single,1000$,Black,Yes,170
+12,Ns,F,31,Married,800$,White,No,183
+19,S,M,27,Married,1300$,Black,Yes,150
+30,S,F,35,Married,2000$,Red,Yes,155
+9,Vs,M,40,Married,5000$,Green,No,166
+10,Vs,M,45,Married,600$,Black,No,160
+25,Ns,M,30,Single,2500$,Green,No,158
+12,Vs,F,29,Single,700$,Green,Yes,155
+22,Ns,F,34,Married,3000$,Red,Yes,160
+30,S,M,36,Single,700$,White,No,177
+26,S,F,50,Married,10000$,Green,Yes,173
+16,Vs,M,46,Married,8000$,Black,Yes,185
+17,Ns,M,24,Single,400$,Red,Yes,180
+16,S,M,30,Married,4000$,White,No,183
+40,Vs,F,18,Single,1500$,Green,Yes,168
+20,Vs,M,15,Single,7000$,White,Yes,169
+21,S,F,23,Single,900$,Black,Yes,155
